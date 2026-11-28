@@ -1,0 +1,43 @@
+{
+ "task": 1,
+ "mois": "Novembre 2026",
+ "mslug": "novembre-2026",
+ "combi": 54,
+ "mini": 60,
+ "maxi": 120,
+ "consigne": "Vous prêtez votre logement à un(e) ami(e) pendant votre absence. Vous lui écrivez un message pour lui expliquer comment récupérer les clés, lui présenter les équipements disponibles et lui donner quelques conseils pour son séjour.",
+ "mots_cles": ["logement", "absence", "récupérer", "clés", "équipements", "conseils", "séjour"],
+ "points": [
+  "Saluer votre ami(e) (tutoiement)",
+  "Expliquer comment récupérer les clés",
+  "Présenter les équipements disponibles",
+  "Donner quelques conseils pour le séjour",
+  "Conclure et signer"
+ ],
+ "copie": "Salut Nadia, merci de garder mon appartement pendant mon absence ! Pour les clés, [[tu peux les récupérer à ma voisine|tu peux les récupérer chez ma voisine|On récupère quelque chose « chez » quelqu'un, pas « à »]], Mme Tremblay, au deuxième étage. Dans l'appartement, il y a une machine à laver, le wifi et [[une télévision avec Netflix que tu peux l'utiliser|une télévision avec Netflix que tu peux utiliser|Après « que », on ne répète pas le pronom « l' »]]. Le code du wifi est sur le frigo. [[Il y a un supermarché a côté|Il y a un supermarché à côté|« À côté » prend un accent : « a » sans accent est le verbe avoir]], il ferme à 22 h. N'oublie pas d'arroser mes plantes, [[ils ont besoin d'eau|elles ont besoin d'eau|« Plantes » est féminin : on reprend par « elles »]] deux fois par semaine. [[Si tu aurais un problème|Si tu as un problème|Après « si », jamais de conditionnel : « si tu as »]], appelle-moi. Bon séjour ! Bises, Youssef",
+ "modele": [
+  ["Salutation", "Salut Nadia,"],
+  ["Introduction", "Merci encore de t'occuper de mon appartement pendant mes deux semaines d'absence !"],
+  ["Clés", "Pour les clés, passe chez ma voisine, Mme Tremblay, au deuxième étage : elle te les remettra dès vendredi soir."],
+  ["Équipements", "Tu trouveras une machine à laver, une cuisine bien équipée et une télévision avec Netflix. Le code du wifi est collé sur le frigo."],
+  ["Conseils", "Le supermarché d'à côté ferme à 22 h et le bus 51 passe juste devant l'immeuble. N'oublie pas d'arroser mes plantes deux fois par semaine, et ferme bien les fenêtres : il fait froid !"],
+  ["Conclusion", "En cas de problème, appelle-moi sans hésiter. Fais comme chez toi !"],
+  ["Signature", "Bises, Youssef"]
+ ],
+ "vocab": [
+  "fais comme chez toi",
+  "remettre les clés à quelqu'un",
+  "une cuisine bien équipée",
+  "le code du wifi",
+  "arroser les plantes",
+  "en cas de problème"
+ ],
+ "bilan": [
+  ["Points forts", ["Les trois éléments de la consigne sont traités", "Ton amical et registre adapté (tutoiement)", "Longueur respectée : entre 60 et 120 mots"]],
+  ["À améliorer", ["Choisir la bonne préposition (chez, à)", "Accorder les pronoms (plantes → elles)", "Pas de conditionnel après « si »"]],
+  ["Conseils pour l'examen", ["Gardez 2 minutes pour vous relire", "Comptez vos mots avant de valider", "Terminez par une formule amicale et une signature"]]
+ ],
+ "titre_court": "Prêter son logement à un ami",
+ "thumb": "PRÊTER SON LOGEMENT|EXERCICE CORRIGÉ",
+ "prenom": "Youssef"
+}

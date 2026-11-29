@@ -1,0 +1,92 @@
+{
+ "task": 2,
+ "mois": "Novembre 2026",
+ "mslug": "novembre-2026",
+ "combi": 20,
+ "mini": 120,
+ "maxi": 150,
+ "consigne": "Vous avez lu un débat sur un forum au sujet des formations en ligne. Écrivez un message pour raconter votre propre expérience (cours de langue, formation professionnelle, etc.). Dites ce que vous avez apprécié et ce que vous avez moins aimé.",
+ "mots_cles": [
+  "débat sur un forum",
+  "formations en ligne",
+  "message",
+  "votre propre expérience",
+  "ce que vous avez apprécié",
+  "ce que vous avez moins aimé"
+ ],
+ "points": [
+  "Réagir au débat du forum en une phrase",
+  "Présenter votre formation (quoi, quand, où)",
+  "Dire ce que vous avez apprécié, avec un exemple",
+  "Dire ce que vous avez moins aimé, avec un exemple",
+  "Conclure par un avis et une question au forum"
+ ],
+ "copie": "Bonjour à tous ! J'ai lu votre débat sur les formations en ligne et je veux partager mon expérience. L'année dernière, [[je me suis inscrit|je me suis inscrite|Nadège est une femme : on accorde « inscrite »]] à une formation en gestion de projet sur internet. Ce que j'ai le plus apprécié, c'est la liberté : j'étudiais le soir, après mon travail, depuis Douala. [[Les cours étaient bien organisé|Les cours étaient bien organisés|« Les cours » est au pluriel : « organisés »]] et les formateurs répondaient vite à nos questions. Par contre, j'ai moins aimé le manque de contact humain. [[Les exercices en groupe était compliqués|Les exercices en groupe étaient compliqués|Le sujet est « les exercices » : le verbe se met au pluriel, « étaient »]] à cause des coupures d'internet. [[Je me rappelle de mon premier examen|Je me rappelle mon premier examen|On dit « se rappeler quelque chose », sans « de »]] en ligne : la connexion a coupé deux fois ! [[Si j'aurais su|Si j'avais su|Après « si », jamais de conditionnel : « si j'avais su »]], j'aurais acheté une meilleure clé internet. Malgré tout, je recommande cette formation, surtout si vous préparez un projet au Canada. Et vous, qu'en pensez-vous ?",
+ "modele": [
+  [
+   "Accroche",
+   "Bonjour à tous ! J'ai lu votre débat sur les formations en ligne et je souhaite partager mon expérience."
+  ],
+  [
+   "Contexte",
+   "L'année dernière, je me suis inscrite à une formation en gestion de projet sur internet, depuis Douala, pour préparer mon projet au Canada."
+  ],
+  [
+   "Apprécié",
+   "Ce que j'ai le plus apprécié, c'est la liberté : j'étudiais le soir, après mon travail. Les cours étaient bien organisés et les formateurs répondaient vite à nos questions."
+  ],
+  [
+   "Moins aimé",
+   "En revanche, j'ai moins aimé le manque de contact humain. Les exercices en groupe étaient compliqués à cause des coupures d'internet."
+  ],
+  [
+   "Anecdote",
+   "Je me rappelle mon premier examen en ligne : la connexion a coupé deux fois ! Si j'avais su, j'aurais acheté une meilleure clé internet."
+  ],
+  [
+   "Bilan",
+   "Malgré tout, cette formation m'a permis d'obtenir un certificat reconnu."
+  ],
+  [
+   "Conclusion",
+   "Je la recommande, surtout si vous êtes bien organisés. Et vous, quelle est votre expérience ?"
+  ]
+ ],
+ "vocab": [
+  "suivre une formation à distance",
+  "s'inscrire à un cours",
+  "ce que j'ai le plus apprécié, c'est…",
+  "en revanche / par contre",
+  "le manque de contact humain",
+  "je la recommande vivement"
+ ],
+ "bilan": [
+  [
+   "Points forts",
+   [
+    "Lien clair avec le débat du forum",
+    "Positif et négatif bien séparés",
+    "Anecdote concrète et vivante"
+   ]
+  ],
+  [
+   "À améliorer",
+   [
+    "Accords : inscrite, organisés, étaient",
+    "« se rappeler quelque chose », sans « de »",
+    "Jamais de conditionnel après « si »"
+   ]
+  ],
+  [
+   "Conseils pour l'examen",
+   [
+    "Un paragraphe pour chaque partie de la consigne",
+    "Racontez au passé : imparfait + passé composé",
+    "Visez 130 à 145 mots"
+   ]
+  ]
+ ],
+ "titre_court": "Mon expérience de formation en ligne",
+ "thumb": "FORMATION EN LIGNE|EXERCICE CORRIGÉ",
+ "prenom": "Nadège"
+}

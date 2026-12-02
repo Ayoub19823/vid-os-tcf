@@ -1,0 +1,43 @@
+{
+ "task": 1,
+ "mois": "Décembre 2026",
+ "mslug": "dcembre-2026",
+ "combi": 2,
+ "mini": 60,
+ "maxi": 120,
+ "consigne": "Vous prévoyez de passer vos vacances en France. Vous écrivez un courriel à un hôtel pour réserver votre séjour. Précisez vos dates d’arrivée et de départ, le nombre de personnes et le type de chambre souhaité. Indiquez également vos préférences concernant les services de l’hôtel.",
+ "mots_cles": ["vacances", "courriel", "réserver", "dates", "départ", "nombre de personnes", "type de chambre", "préférences", "services"],
+ "points": [
+  "Saluer de façon formelle (vouvoiement)",
+  "Préciser les dates d'arrivée et de départ",
+  "Indiquer le nombre de personnes et le type de chambre",
+  "Exprimer vos préférences sur les services de l'hôtel",
+  "Conclure poliment et signer"
+ ],
+ "copie": "Madame, Monsieur, je voudrais réserver une chambre dans votre hôtel à Nice pour mes vacances. [[Nous arriverons en 18 décembre|Nous arriverons le 18 décembre|Avec une date, on dit « le 18 décembre », pas « en »]] et nous partirons le 26 décembre. [[Nous serons deux personne|Nous serons deux personnes|Après « deux », le nom prend un « s »]], mon mari et moi. Je souhaite une chambre double [[avec un balcon qui donne à la mer|avec un balcon qui donne sur la mer|On dit « donner sur » la mer]]. [[Est-ce que le petit-déjeuner est inclut|Est-ce que le petit-déjeuner est inclus|Le participe d'« inclure » est « inclus »]] dans le prix ? [[Pouvez-vous me dire si il y a un parking|Pouvez-vous me dire s'il y a un parking|Devant « il », « si » devient « s' »]] et une navette pour l'aéroport ? Je vous remercie d'avance pour votre réponse. Cordialement, Prisca Mba",
+ "modele": [
+  ["Salutation", "Madame, Monsieur,"],
+  ["Introduction", "Je souhaiterais réserver une chambre dans votre hôtel à Nice pour nos vacances de fin d'année en France."],
+  ["Dates", "Nous arriverons le vendredi 18 décembre en fin d'après-midi et nous repartirons le samedi 26 décembre au matin, soit huit nuits."],
+  ["Chambre", "Nous serons deux adultes, mon mari et moi. Nous aimerions une chambre double, si possible avec un balcon qui donne sur la mer."],
+  ["Services", "Le petit-déjeuner est-il inclus dans le prix ? Pourriez-vous également me dire s'il y a un parking et une navette pour l'aéroport ?"],
+  ["Conclusion", "Dans l'attente de votre confirmation, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."],
+  ["Signature", "Prisca Mba"]
+ ],
+ "vocab": [
+  "réserver une chambre double",
+  "une chambre qui donne sur la mer",
+  "le petit-déjeuner est inclus",
+  "une navette pour l'aéroport",
+  "dans l'attente de votre confirmation",
+  "mes salutations distinguées"
+ ],
+ "bilan": [
+  ["Points forts", ["Toutes les informations demandées sont présentes", "Registre formel et vouvoiement adaptés", "Longueur respectée : entre 60 et 120 mots"]],
+  ["À améliorer", ["Les dates : « le 18 décembre »", "Les accords et les participes (personnes, inclus)", "Les prépositions et l'élision (donner sur, s'il)"]],
+  ["Conseils pour l'examen", ["Reprenez chaque élément de la consigne", "Comptez vos mots avant de valider", "Terminez par une formule de politesse et une signature"]]
+ ],
+ "titre_court": "Réserver une chambre d'hôtel",
+ "thumb": "RÉSERVER UN HÔTEL|EXERCICE CORRIGÉ",
+ "prenom": "Prisca"
+}

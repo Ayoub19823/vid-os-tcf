@@ -10,7 +10,7 @@ k=$1; OUT=$2
 D=/home/claude/v24; W=/home/claude/work/$k; V6=/tmp/claude-0/-home-claude/7a22c9af-0a80-57d2-89a2-1a32e1824476/scratchpad/v6
 NARR=/home/claude/pipe/narr; P=$D/p_$k; mkdir -p $P $D/$k /home/claude/out
 eval $(python3 -c "import json;S=json.load(open('$W/spec.json'));print(f\"TA={S['task']} CB={S['combi']} MS={S['mslug']} TH='{S['thumb']}'\")")
-MOIS=$(python3 -c "s='$MS'.split('-'); print(s[0].capitalize()+' '+s[1])")
+MOIS=$(python3 -c "s='$MS'.split('-'); m={'dcembre':'décembre','decembre':'décembre','fvrier':'février','fevrier':'février','aot':'août','aout':'août'}.get(s[0],s[0]); print(m.capitalize()+' '+s[1])")
 CAP=$D/cap_${MS}_C${CB}_EE${TA}
 cd $D
 # 1. captures du site
@@ -60,7 +60,7 @@ json.dump(S, open('$P/spec_r.json', 'w'), ensure_ascii=False, indent=1)
 print('narration ok, sujet annoncé', round(N4, 2), 's ; corps', round(tot, 1), 's ;', [(x['kind'], x['t0']) for x in steps])
 EOF
 python3 kinetic3.py $P/kin_$k.json $P/kin_$k.mp4
-MODE=EE SUBJ=$TA PARTIE=$CB MOIS="$MOIS" TACHE=$TA CAPDIR=$CAP/ OUTK=$P/site_${k}_ WARP=$P/${k}_warp.json POPMOD=$D/omni.py python3 site3.py render
+MSLUG_URL=$MS MODE=EE SUBJ=$TA PARTIE=$CB MOIS="$MOIS" TACHE=$TA CAPDIR=$CAP/ OUTK=$P/site_${k}_ WARP=$P/${k}_warp.json POPMOD=$D/omni.py python3 site3.py render
 # 3. corps (consigne, copie, corrections, modèle, vocabulaire, bilan) + outro
 (cd $V6 && python3 ee_body.py $P/spec_r.json $D/$k/bodynarr.wav $D/$k/body.mp4)
 # 4. montage final

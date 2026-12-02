@@ -44,7 +44,7 @@ BG.alpha_composite(lg, (60, 38))
 CW, CH = 1472, 828
 WX, WY = (W - CW) // 2, 196            # content top-left
 BAR = 46
-MOIS = os.environ.get("MOIS", "Octobre 2026"); MSLUG = MOIS.lower().replace(" ", "-").replace("é", "e").replace("û", "u")
+MOIS = os.environ.get("MOIS", "Octobre 2026"); MSLUG = os.environ.get("MSLUG_URL") or MOIS.lower().replace(" ", "-").replace("é", "e").replace("û", "u")
 EE = os.environ.get("MODE") == "EE"
 EPR = "expression-ecrite" if EE else "expression-orale"; EPL = "Expression écrite" if EE else "Expression orale"; UNIT = "Combinaison" if EE else "Partie"
 URL = "formation-tcfcanada.com/epreuve/" + EPR + "/sujets-actualites/" + MSLUG

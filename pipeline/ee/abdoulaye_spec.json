@@ -1,0 +1,95 @@
+{
+ "task": 2,
+ "mois": "Décembre 2026",
+ "mslug": "dcembre-2026",
+ "combi": 4,
+ "mini": 120,
+ "maxi": 150,
+ "consigne": "Votre direction est à la recherche d’une salle pour la fête de fin d’année, capable d’accueillir 100 invités. Rédigez un message à la direction pour leur dire que vous avez trouvé un local idéal. (lieu, tarifs, services, etc.).",
+ "mots_cles": [
+  "direction",
+  "salle",
+  "fête",
+  "100 invités",
+  "message",
+  "local idéal",
+  "lieu",
+  "tarifs",
+  "services"
+ ],
+ "points": [
+  "Saluer la direction de façon formelle",
+  "Annoncer que vous avez trouvé un local idéal",
+  "Présenter le lieu et sa capacité (100 invités)",
+  "Détailler les tarifs et les services",
+  "Proposer la suite et prendre congé poliment"
+ ],
+ "copie": "Madame, Monsieur, suite à votre recherche d'une salle pour la fête de fin d'année, j'ai le plaisir de vous informer que j'ai trouvé un local idéal. Il s'agit de la salle « Le Belvédère », [[qui se trouve à dix minutes de le bureau|qui se trouve à dix minutes du bureau|« de + le » se contracte toujours en « du »]]. Elle peut accueillir jusqu'à cent vingt invités et elle dispose d'un parking gratuit. [[Le tarif est de 2 500 dollars pour la soirée, ça inclut|Le tarif est de 2 500 dollars pour la soirée, ce qui inclut|Message formel : évitez « ça », écrivez « ce qui inclut »]] le repas, les boissons et la décoration. Le propriétaire propose aussi un DJ et [[un service de vestiaire gratuite|un service de vestiaire gratuit|« Service » est masculin : « gratuit »]]. [[Je l'ai visité samedi dernier|Je l'ai visitée samedi dernier|COD « l' » (la salle) placé avant « avoir » : on accorde « visitée »]] et j'ai trouvé l'endroit très chaleureux. La salle est libre le 19 décembre, mais il faut réserver avant vendredi. Si vous êtes d'accord, je peux contacter le propriétaire dès demain. Je reste à votre disposition pour [[tout information|toute information|« Information » est féminin : « toute information »]] complémentaire. Cordialement, Abdoulaye",
+ "modele": [
+  [
+   "Salutation",
+   "Madame, Monsieur, suite à votre recherche d'une salle pour la fête de fin d'année, j'ai le plaisir de vous annoncer que j'ai trouvé un local idéal."
+  ],
+  [
+   "Lieu",
+   "Il s'agit de la salle « Le Belvédère », située à dix minutes du bureau. Elle peut accueillir jusqu'à cent vingt invités et dispose d'un grand parking gratuit."
+  ],
+  [
+   "Tarifs",
+   "Le tarif est de 2 500 dollars pour la soirée, ce qui inclut le repas, les boissons et la décoration."
+  ],
+  [
+   "Services",
+   "Le propriétaire propose également un DJ, une sonorisation complète et un service de vestiaire gratuit."
+  ],
+  [
+   "Visite",
+   "Je l'ai visitée samedi dernier : l'endroit est lumineux, chaleureux et très bien entretenu."
+  ],
+  [
+   "Date",
+   "La salle est libre le 19 décembre, mais il faut réserver avant vendredi prochain."
+  ],
+  [
+   "Conclusion",
+   "Si vous êtes d'accord, je peux contacter le propriétaire dès demain. Je reste à votre disposition pour toute information complémentaire. Cordialement, Abdoulaye Traoré"
+  ]
+ ],
+ "vocab": [
+  "j'ai le plaisir de vous annoncer",
+  "il s'agit de…",
+  "pouvoir accueillir jusqu'à…",
+  "ce qui inclut…",
+  "disposer de…",
+  "je reste à votre disposition"
+ ],
+ "bilan": [
+  [
+   "Points forts",
+   [
+    "Message clair et bien organisé",
+    "Tous les éléments de la consigne traités",
+    "Registre formel adapté à la direction"
+   ]
+  ],
+  [
+   "À améliorer",
+   [
+    "Contraction « de + le » = « du »",
+    "Accord du participe passé avec le COD",
+    "Genre des noms : « toute information »"
+   ]
+  ],
+  [
+   "Conseils pour l'examen",
+   [
+    "Un paragraphe pour lieu, tarifs et services",
+    "Bannissez « ça » dans un message formel",
+    "Visez 130 à 145 mots"
+   ]
+  ]
+ ],
+ "titre_court": "Proposer une salle pour la fête",
+ "thumb": "SALLE POUR LA FÊTE|EXERCICE CORRIGÉ",
+ "prenom": "Abdoulaye"
+}

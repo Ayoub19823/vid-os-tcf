@@ -9,7 +9,7 @@ set -e
 k=$1; TA=$2; PT=$3; SK=$4; MS=$5; OUT=$6; TH=$7
 D=/home/claude/v24; W=/home/claude/work/$k; V6=/tmp/claude-0/-home-claude/7a22c9af-0a80-57d2-89a2-1a32e1824476/scratchpad/v6
 NARR=/home/claude/pipe/narr; P=$D/p_$k; mkdir -p $P $D/$k /home/claude/out
-MOIS=$(python3 -c "s='$MS'.split('-'); print(s[0].capitalize()+' '+s[1])")
+MOIS=$(python3 -c "s='$MS'.replace('dcembre','décembre').replace('fvrier','février').replace('aot','août').split('-'); print(s[0].capitalize()+' '+s[1])")
 CAP=$D/cap_${MS}_P${PT}_T${TA}/
 cd $D
 # 1. captures du site (une fois par partie / tâche)

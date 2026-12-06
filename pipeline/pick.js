@@ -12,7 +12,7 @@ const { chromium } = require('playwright');
     const parts = await p.evaluate(() => [...new Set([...document.querySelectorAll('button *')].filter(e => e.children.length == 0).map(e => (e.textContent.trim().match(/^Partie (\d+)$/) || [])[1]).filter(Boolean))].map(Number).sort((a, b) => a - b));
     for (const pt of parts) {
       const H = p.getByText('Partie ' + pt, { exact: true }).last();
-      await H.scrollIntoViewIfNeeded(); await H.click(); await p.waitForTimeout(1200);
+      await H.scrollIntoViewIfNeeded(); try { await H.click({timeout:4000}); } catch(e) { console.error("partie "+pt+" désactivée ("+m+")"); continue; } await p.waitForTimeout(1200);
       for (const t of [2, 3]) {
         const tab = p.getByText('Tâche ' + t, { exact: true }).first().locator('xpath=ancestor::button[1]');
         if (!(await tab.count())) continue;

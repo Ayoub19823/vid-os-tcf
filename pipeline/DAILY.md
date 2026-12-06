@@ -1,6 +1,6 @@
 # Vidéo quotidienne — TCF Canada, expression orale + expression écrite (procédure)
 
-Objectif : chaque jour, une vidéo publiée sur YouTube à **19 h 00, heure de Casablanca** (fuseau Metricool `Africa/Casablanca`),
+Objectif (consigne d'Ayoub du 06/12/2026) : **deux vidéos par semaine seulement, le mercredi et le samedi**, publiées sur YouTube à **19 h 00, heure de Casablanca** (fuseau Metricool `Africa/Casablanca`),
 sur un sujet d'actualité **tiré au hasard** parmi ceux qui n'ont pas encore de vidéo, puis reliée à son sujet sur le site.
 Langue de travail : français. On s'adresse à Ayoub (fondateur de formation-tcfcanada.com, « PACK AYOUB »).
 
@@ -14,14 +14,16 @@ Style unique `pipeline/v6/thumb_v2.py` (appelé automatiquement par make_video.s
 « TÂCHE N » en jaune, « EXPRESSION ORALE / ÉCRITE » en blanc, encadré blanc avec le sujet (1re ligne de la miniature, courte), 3 coches, et la NOUVELLE photo
 `ayoub_full.png` (photo complète fournie le 01/11/2026 : costume bleu marine, cravate bordeaux, bras croisés ; validée par Ayoub). Ne jamais utiliser l'ancienne photo en chemise bleue (person.png).
 
-## 0 bis. Rotation sur 4 jours (règle d'Ayoub)
-`(date_du_jour − 2026-10-29).days % 4` → **0 = Expression orale Tâche 2**, **1 = Expression orale Tâche 3**,
-**2 = Expression écrite Tâche 1 (exercice corrigé)**, **3 = Expression écrite Tâche 2 (exercice corrigé)**.
-(29/10 EO T2, 30/10 EO T3, 31/10 EE T1, 01/11 EE T2, 02/11 EO T2, …). Expression orale : sections 1 à 6. Expression écrite : section 8.
+## 0 bis. Rotation (règle d'Ayoub, mise à jour le 06/12/2026)
+Publication **le mercredi et le samedi uniquement**. Ordre cyclique : **Expression orale Tâche 2** → **Expression orale Tâche 3** →
+**Expression écrite Tâche 1 (exercice corrigé)** → **Expression écrite Tâche 2 (exercice corrigé)** → EO T2 → …
+Le type du jour est celui qui SUIT la dernière ligne de `historique.csv` (colonnes `epreuve` + `tache`).
+(Ex. : 05/12 EO T3 → mer. 09/12 EE T1, sam. 12/12 EE T2, mer. 16/12 EO T2, sam. 19/12 EO T3.) Expression orale : sections 1 à 6. Expression écrite : section 8.
 
 ## 1. Choisir le sujet (expression orale)
 - `cd /home/claude/pipe && MOIS="<mois-courant>,<mois-précédent>" node pick.js > sujets.json`
   (ex. `MOIS="novembre-2026,octobre-2026"`). Le mois courant d'abord : n'utiliser le mois précédent que si tout le mois courant a déjà sa vidéo.
+  Les parties désactivées sur le site (pas encore publiées) sont ignorées par pick.js. Écarter les sujets mal saisis (ex. texte commençant par « tache 3 »).
 - Exclure `video: true` et les sujets déjà présents dans `pipeline/historique.csv`. Tirer au hasard parmi les sujets de la tâche imposée par la rotation.
 
 ## 2. Écrire le scénario — `/home/claude/v24/scen_<AAAAMMJJ>.py`

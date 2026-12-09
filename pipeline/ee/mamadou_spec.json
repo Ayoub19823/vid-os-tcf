@@ -1,0 +1,94 @@
+{
+ "task": 1,
+ "mois": "Décembre 2026",
+ "mslug": "dcembre-2026",
+ "combi": 18,
+ "mini": 60,
+ "maxi": 120,
+ "consigne": "Vous allez déménager. Des amis ont accepté de vous aider. Vous leur rédigez un message collectif pour leur expliquer comment le déménagement va se passer (lieu, horaires, durée, trajet, tâches à faire, etc.).",
+ "mots_cles": [
+  "déménager",
+  "amis",
+  "message collectif",
+  "lieu",
+  "horaires",
+  "durée",
+  "trajet",
+  "tâches"
+ ],
+ "points": [
+  "Saluer le groupe d'amis",
+  "Remercier et annoncer la date",
+  "Donner le lieu et les horaires",
+  "Préciser la durée et le trajet",
+  "Répartir les tâches et signer"
+ ],
+ "copie": "Salut tout le monde, [[comme vous savez|comme vous le savez|On dit « comme vous le savez », avec le pronom « le »]], je déménage samedi prochain. Merci encore d'avoir accepté de m'aider ! On se retrouve à 8 h [[au matin|du matin|On dit « 8 h du matin », pas « au matin »]] devant mon immeuble, 12 rue Saint-Denis. J'ai loué un camion et le nouvel appartement est à vingt minutes en voiture. Le déménagement va durer environ quatre [[heure|heures|« Heure » prend un « s » au pluriel]]. Ali et Karim porteront les meubles, les filles [[va emballer|vont emballer|Le verbe s'accorde avec le sujet pluriel : « vont »]] la vaisselle. [[N'oubliez pas d'amener des gants !|N'oubliez pas d'apporter des gants !|On « apporte » un objet, on « amène » une personne]] Je m'occupe du repas à midi : des pizzas et du jus pour toute l'équipe. À samedi, Mamadou",
+ "modele": [
+  [
+   "Salutation",
+   "Salut tout le monde,"
+  ],
+  [
+   "Introduction",
+   "Comme vous le savez, je déménage samedi prochain. Merci mille fois d'avoir accepté de me donner un coup de main !"
+  ],
+  [
+   "Lieu, horaire",
+   "Rendez-vous à 8 h du matin devant mon immeuble, au 12 rue Saint-Denis."
+  ],
+  [
+   "Trajet",
+   "J'ai loué un camion : le nouvel appartement est à Laval, à vingt minutes de route. Ceux qui n'ont pas de voiture monteront avec moi."
+  ],
+  [
+   "Durée",
+   "Si tout se passe bien, nous aurons terminé vers midi, donc en quatre heures environ."
+  ],
+  [
+   "Tâches",
+   "Ali et Karim porteront les meubles, les filles emballeront la vaisselle et je m'occuperai des cartons. Pensez à apporter des gants !"
+  ],
+  [
+   "Signature",
+   "Ensuite, je vous invite tous à déjeuner. À samedi ! Mamadou"
+  ]
+ ],
+ "vocab": [
+  "donner un coup de main",
+  "louer un camion",
+  "emballer la vaisselle",
+  "porter les meubles",
+  "des cartons de déménagement",
+  "rendez-vous à 8 h du matin"
+ ],
+ "bilan": [
+  [
+   "Points forts",
+   [
+    "Toutes les informations demandées sont présentes",
+    "Ton amical adapté à un message collectif",
+    "Longueur respectée : entre 60 et 120 mots"
+   ]
+  ],
+  [
+   "À améliorer",
+   [
+    "Accorder le verbe avec un sujet pluriel",
+    "Distinguer « apporter » et « amener »",
+    "Vérifier les pluriels (heures, minutes…)"
+   ]
+  ],
+  [
+   "Conseils pour l'examen",
+   [
+    "Reprenez chaque élément entre parenthèses",
+    "Comptez vos mots avant de valider",
+    "Terminez par un remerciement et une signature"
+   ]
+  ]
+ ],
+ "titre_court": "Organiser un déménagement entre amis",
+ "thumb": "ORGANISER UN DÉMÉNAGEMENT|EXERCICE CORRIGÉ",
+ "prenom": "Mamadou"
+}

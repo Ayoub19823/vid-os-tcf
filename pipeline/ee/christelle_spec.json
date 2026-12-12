@@ -1,0 +1,93 @@
+{
+ "task": 2,
+ "mois": "Décembre 2026",
+ "mslug": "dcembre-2026",
+ "combi": 10,
+ "mini": 120,
+ "maxi": 150,
+ "consigne": "Vous travaillez dans une association qui aide les personnes âgées. Rédigez un article de blog pour raconter vos expériences et convaincre d’autres personnes de rejoindre l’association.",
+ "mots_cles": [
+  "association",
+  "personnes âgées",
+  "article de blog",
+  "raconter",
+  "expériences",
+  "convaincre",
+  "rejoindre"
+ ],
+ "points": [
+  "Présenter l'association et votre rôle",
+  "Raconter vos expériences (passé composé, présent)",
+  "Donner un exemple concret et marquant",
+  "Expliquer ce que cela vous apporte",
+  "Convaincre le lecteur avec un appel final"
+ ],
+ "copie": "Depuis deux ans, je travaille à « Main tendue », une association qui aide les personnes âgées de mon quartier, à Montréal. Chaque semaine, je rends visite à des aînés qui vivent seuls. [[Je leur aide|Je les aide|On dit « aider quelqu'un » : le pronom COD est « les »]] à faire leurs courses, nous jouons aux cartes et nous discutons pendant des heures. Madame Roy, une dame de quatre-vingt-neuf ans, est devenue comme une grand-mère pour moi. [[Elle m'a apprit|Elle m'a appris|Participe passé d'« apprendre » : « appris »]] des recettes québécoises et elle m'a raconté toute sa vie. Grâce à ces rencontres, je me sens utile et je reçois [[pleins de sourires|plein de sourires|« Plein de » (= beaucoup de) est invariable]] chaque jour. Honnêtement, [[c'est trop bien|c'est vraiment enrichissant|À l'écrit, évitez le registre familier « trop bien »]]. Beaucoup de personnes âgées souffrent de solitude et ont besoin de nous. [[Si vous auriez|Si vous avez|Après « si » de condition, jamais de conditionnel]] quelques heures libres par semaine, rejoignez-nous : vous ne le regretterez pas !",
+ "modele": [
+  [
+   "Accroche",
+   "Vous avez quelques heures libres par semaine ? Alors, cet article est pour vous !"
+  ],
+  [
+   "Présentation",
+   "Depuis deux ans, je travaille à « Main tendue », une association qui aide les personnes âgées de mon quartier, à Montréal."
+  ],
+  [
+   "Missions",
+   "Chaque semaine, je rends visite à des aînés qui vivent seuls. Je les aide à faire leurs courses, nous jouons aux cartes et nous discutons longuement."
+  ],
+  [
+   "Souvenir",
+   "Madame Roy, quatre-vingt-neuf ans, est devenue comme une grand-mère pour moi. Elle m'a appris des recettes québécoises et m'a raconté toute sa vie."
+  ],
+  [
+   "Bénéfices",
+   "Grâce à ces rencontres, je me sens utile et je reçois plein de sourires. C'est une expérience vraiment enrichissante."
+  ],
+  [
+   "Constat",
+   "Pourtant, beaucoup de personnes âgées souffrent encore de solitude, et nous manquons de bénévoles."
+  ],
+  [
+   "Appel",
+   "Si vous avez un peu de temps, rejoignez-nous : une heure par semaine peut changer une vie. Vous ne le regretterez pas !"
+  ]
+ ],
+ "vocab": [
+  "faire du bénévolat",
+  "rompre la solitude",
+  "rendre visite à quelqu'un",
+  "se sentir utile",
+  "une expérience enrichissante",
+  "N'hésitez plus, rejoignez-nous !"
+ ],
+ "bilan": [
+  [
+   "Points forts",
+   [
+    "Expériences concrètes et vivantes",
+    "Un exemple personnel marquant",
+    "Appel final convaincant"
+   ]
+  ],
+  [
+   "À améliorer",
+   [
+    "« Aider quelqu'un » : les, pas leur",
+    "Participes passés et « plein de »",
+    "Registre familier et « si » + conditionnel"
+   ]
+  ],
+  [
+   "Conseils pour l'examen",
+   [
+    "Racontez ET convainquez : les deux sont demandés",
+    "Terminez par un appel direct au lecteur",
+    "Visez 130 à 140 mots pour être tranquille"
+   ]
+  ]
+ ],
+ "titre_court": "Aider les personnes âgées",
+ "thumb": "AIDER LES PERSONNES ÂGÉES|EXERCICE CORRIGÉ",
+ "prenom": "Christelle"
+}

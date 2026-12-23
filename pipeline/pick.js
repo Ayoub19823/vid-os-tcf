@@ -6,13 +6,11 @@ const { chromium } = require('playwright');
   const p = await b.newPage({ viewport: { width: 1600, height: 900 }, ignoreHTTPSErrors: true });
   const out = [];
   for (const m of (process.env.MOIS || 'novembre-2026').split(',')) {
-    await p.goto('https://www.formation-tcfcanada.com/epreuve/expression-orale/sujets-actualites/' + m, { waitUntil: 'networkidle', timeout: 60000 });
-    await p.waitForTimeout(1500); await p.keyboard.press('Escape');
-    await p.getByRole('button', { name: 'Tout refuser' }).click().catch(() => {});
+    await require('./ready.js')(p, 'https://www.formation-tcfcanada.com/epreuve/expression-orale/sujets-actualites/' + m);
     const parts = await p.evaluate(() => [...new Set([...document.querySelectorAll('button *')].filter(e => e.children.length == 0).map(e => (e.textContent.trim().match(/^Partie (\d+)$/) || [])[1]).filter(Boolean))].map(Number).sort((a, b) => a - b));
     for (const pt of parts) {
       const H = p.getByText('Partie ' + pt, { exact: true }).last();
-      await H.scrollIntoViewIfNeeded(); try { await H.click({timeout:4000}); } catch(e) { console.error("partie "+pt+" désactivée ("+m+")"); continue; } await p.waitForTimeout(1200);
+      await H.scrollIntoViewIfNeeded(); if (await p.getByText('Nouvelle série disponible').count()) { await p.keyboard.press('Escape'); await p.waitForTimeout(600); } try { await H.click({timeout:4000}); } catch(e) { console.error("partie "+pt+" désactivée ("+m+")"); continue; } await p.getByText('Tâche 3', { exact: true }).first().waitFor({timeout:8000}).catch(()=>console.error('pas d onglets partie '+pt)); await p.waitForTimeout(800);
       for (const t of [2, 3]) {
         const tab = p.getByText('Tâche ' + t, { exact: true }).first().locator('xpath=ancestor::button[1]');
         if (!(await tab.count())) continue;

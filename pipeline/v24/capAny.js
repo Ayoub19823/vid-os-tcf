@@ -7,9 +7,7 @@ const ease = t => t<.5 ? 4*t*t*t : 1-Math.pow(-2*t+2,3)/2;
   const PT = process.env.PARTIE || '14'; const OUT = process.env.CAPDIR || 'cap'; fs.mkdirSync(OUT,{recursive:true}); const J = {};
   const box = async (l) => { const r = await l.boundingBox(); return r && [r.x, r.y, r.x+r.width, r.y+r.height]; };
   const shot = async (n) => p.screenshot({ path: `${OUT}/${n}.png` });
-  await p.goto('https://www.formation-tcfcanada.com/epreuve/expression-orale/sujets-actualites/'+(process.env.MSLUG||'novembre-2026'), { waitUntil: 'networkidle', timeout: 60000 });
-  await p.waitForTimeout(1500); await p.keyboard.press('Escape');
-  await p.getByRole('button',{name:'Tout refuser'}).click().catch(()=>{});
+  await require('./ready.js')(p, 'https://www.formation-tcfcanada.com/epreuve/expression-orale/sujets-actualites/'+(process.env.MSLUG||'novembre-2026'));
   await p.addStyleTag({content:'html{scroll-behavior:auto!important}'});
   await p.mouse.move(1590,890);
   const chip = p.getByRole('button',{name:new RegExp('^Partie '+PT+'\\b')}).first();
@@ -29,6 +27,7 @@ const ease = t => t<.5 ? 4*t*t*t : 1-Math.pow(-2*t+2,3)/2;
   J.hdr = hb; console.log('hdr', hb);
   await p.mouse.move((hb[0]+hb[2])/2,(hb[1]+hb[3])/2); await p.waitForTimeout(300); await shot('C0');
   await p.mouse.click((hb[0]+hb[2])/2,(hb[1]+hb[3])/2); await p.waitForTimeout(1500);
+  if (!(await p.getByText('Tâche '+(process.env.TACHE||'3'),{exact:true}).first().isVisible().catch(()=>false))) { await p.getByText('Tâche '+(process.env.TACHE||'3'),{exact:true}).first().waitFor({timeout:12000}).catch(async()=>{ console.log('reclic partie'); await p.mouse.click((hb[0]+hb[2])/2,(hb[1]+hb[3])/2); await p.waitForTimeout(3000); }); await p.waitForTimeout(800); }
   await shot('C1');
   const t2 = p.getByText('Tâche '+(process.env.TACHE||'3'),{exact:true}).first().locator('xpath=ancestor::button[1]');
   J.t2 = await box(t2); console.log('t2', J.t2);

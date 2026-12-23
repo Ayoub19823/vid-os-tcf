@@ -10,7 +10,7 @@ cp -r $R/v6/* $V6/
 cp $R/fonts/*.otf /usr/share/fonts/opentype/inter/
 cp $R/t3/segs.py /home/claude/t3/
 cp $R/narr/*.wav /home/claude/pipe/narr/
-cp $R/pick.js /home/claude/pipe/
+cp $R/pick.js $R/ready.js /home/claude/pipe/
 chmod +x /home/claude/v24/*.sh
 python3 -c "import PIL, numpy, cv2" 2>/dev/null || pip install --break-system-packages -q pillow numpy opencv-python-headless
 node -e "require('playwright')" && which ffmpeg >/dev/null && echo "setup OK"

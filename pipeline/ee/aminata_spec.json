@@ -1,0 +1,94 @@
+{
+ "task": 1,
+ "mois": "Décembre 2026",
+ "mslug": "dcembre-2026",
+ "combi": 23,
+ "mini": 60,
+ "maxi": 120,
+ "consigne": "Vous avez commandé un objet sur Internet et après réception du colis, vous constatez que l’objet est cassé. Rédigez un e-mail au service clientèle pour signaler le problème, décrivez le dommage de l’objet et précisez ce que vous attendez comme solution.",
+ "mots_cles": [
+  "commandé",
+  "Internet",
+  "cassé",
+  "e-mail",
+  "service clientèle",
+  "signaler le problème",
+  "dommage",
+  "solution"
+ ],
+ "points": [
+  "Formule d'appel formelle",
+  "Rappeler la commande",
+  "Signaler le problème",
+  "Décrire le dommage",
+  "Demander une solution et conclure"
+ ],
+ "copie": "Madame, Monsieur, Le 12 décembre, j'ai commandé une lampe de bureau sur votre site (commande n° 45872). Le colis [[a arrivé|est arrivé|« Arriver » se conjugue avec l'auxiliaire « être »]] hier, mais la lampe est [[cassé|cassée|Accord avec « lampe », nom féminin]] : l'abat-jour en verre est brisé et le pied est [[complètement fissurer|complètement fissuré|Participe passé en « -é », pas l'infinitif]]. [[Malgré que le carton était intact|Bien que le carton soit intact|« Bien que » + subjonctif ; évitez « malgré que »]], la lampe est inutilisable. Je [[voudrai|voudrais|Conditionnel de politesse : « je voudrais »]] recevoir une nouvelle lampe dans les plus brefs délais ou, à défaut, être remboursée. Vous trouverez en pièce jointe deux photos du dommage. Dans l'attente de votre réponse, je vous prie d'agréer mes salutations distinguées. Aminata Diallo",
+ "modele": [
+  [
+   "Formule",
+   "Madame, Monsieur,"
+  ],
+  [
+   "Objet",
+   "Je vous écris au sujet de ma commande n° 45872 : une lampe de bureau achetée sur votre site le 12 décembre."
+  ],
+  [
+   "Problème",
+   "Le colis est arrivé hier, mais la lampe était cassée, bien que le carton soit intact."
+  ],
+  [
+   "Dommage",
+   "L'abat-jour en verre est brisé en plusieurs morceaux et le pied est fissuré : la lampe est donc inutilisable."
+  ],
+  [
+   "Solution",
+   "Je souhaiterais recevoir une lampe neuve dans les plus brefs délais ou, à défaut, être remboursée intégralement, frais de livraison compris."
+  ],
+  [
+   "Preuves",
+   "Vous trouverez en pièce jointe deux photos du dommage."
+  ],
+  [
+   "Politesse",
+   "Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Aminata Diallo"
+  ]
+ ],
+ "vocab": [
+  "un colis endommagé",
+  "le numéro de commande",
+  "en pièce jointe",
+  "dans les plus brefs délais",
+  "un produit de remplacement",
+  "un remboursement intégral"
+ ],
+ "bilan": [
+  [
+   "Points forts",
+   [
+    "Les trois éléments demandés sont présents",
+    "Registre formel adapté au service clientèle",
+    "Longueur respectée : entre 60 et 120 mots"
+   ]
+  ],
+  [
+   "À améliorer",
+   [
+    "Choisir le bon auxiliaire : être ou avoir",
+    "Accorder l'adjectif et le participe passé",
+    "« Bien que » toujours suivi du subjonctif"
+   ]
+  ],
+  [
+   "Conseils pour l'examen",
+   [
+    "Donnez la date et le numéro de commande",
+    "Formulez une demande claire et polie",
+    "Comptez vos mots avant de valider"
+   ]
+  ]
+ ],
+ "titre_court": "Signaler un objet reçu cassé",
+ "thumb": "SIGNALER UN OBJET CASSÉ|EXERCICE CORRIGÉ",
+ "prenom": "Aminata"
+}

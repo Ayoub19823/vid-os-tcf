@@ -1,0 +1,91 @@
+{
+ "task": 2,
+ "mois": "Décembre 2026",
+ "mslug": "dcembre-2026",
+ "combi": 29,
+ "mini": 120,
+ "maxi": 150,
+ "consigne": "Vous avez assisté à une fête de voisins du quartier, écrivez un blog pour montrer pourquoi vous avez aimé cette fête.",
+ "mots_cles": [
+  "fête de voisins",
+  "quartier",
+  "blog",
+  "montrer pourquoi",
+  "aimé"
+ ],
+ "points": [
+  "Situer la fête : quand, où, qui",
+  "Raconter le déroulement (passé composé, imparfait)",
+  "Donner au moins deux raisons précises",
+  "Illustrer par un moment ou une rencontre marquante",
+  "Conclure en invitant vos lecteurs"
+ ],
+ "copie": "Samedi dernier, j'ai assisté à la fête des voisins de mon quartier, à Sherbrooke. Depuis mon arrivée au Canada, il y a un an, je ne connaissais presque personne dans ma rue. Les organisateurs avaient installé de grandes tables dans le parc et chaque famille [[a amener|a apporté|Participe passé en « -é », et on apporte un objet (on amène une personne)]] un plat. Moi, j'ai préparé du poulet DG, un plat camerounais, et tout le monde [[ont adoré|a adoré|« Tout le monde » est singulier : verbe au singulier]] ! Les enfants jouaient au ballon pendant que les adultes discutaient. [[Malgré qu'il faisait|Même s'il faisait|« Malgré que » est à éviter : « même si » + indicatif]] un peu froid, l'ambiance était très chaleureuse. J'ai surtout aimé cette fête pour les gens [[qui j'ai rencontrés|que j'ai rencontrés|Pronom relatif COD : « que »]]. Madame Tremblay, ma voisine, m'a même invité à prendre un café chez elle. Aujourd'hui, je me sens vraiment chez moi. [[J'ai hâte pour la prochaine|J'ai hâte d'assister à la prochaine|On dit « avoir hâte de » + infinitif]] édition. Et vous, participez-y !",
+ "modele": [
+  [
+   "Accroche",
+   "Vous ne connaissez pas vos voisins ? Moi non plus, jusqu'à samedi dernier !"
+  ],
+  [
+   "Contexte",
+   "Depuis mon arrivée à Sherbrooke, il y a un an, je ne connaissais presque personne dans ma rue. Alors, j'ai assisté à la fête des voisins du quartier."
+  ],
+  [
+   "Déroulement",
+   "Les organisateurs avaient installé de grandes tables dans le parc, et chaque famille a apporté un plat. Moi, j'ai préparé du poulet DG camerounais : tout le monde a adoré ! Les enfants jouaient au ballon pendant que les adultes discutaient."
+  ],
+  [
+   "Raison 1",
+   "D'abord, l'ambiance était vraiment chaleureuse, même s'il faisait un peu froid ce jour-là."
+  ],
+  [
+   "Raison 2",
+   "Ensuite, et surtout, j'ai aimé les gens que j'ai rencontrés. Madame Tremblay, ma voisine, m'a même invité à prendre un café."
+  ],
+  [
+   "Bilan",
+   "Grâce à cette fête, je me sens enfin chez moi dans mon quartier."
+  ],
+  [
+   "Appel",
+   "J'ai hâte d'assister à la prochaine édition. Et vous, n'hésitez pas : participez-y !"
+  ]
+ ],
+ "vocab": [
+  "créer des liens",
+  "une ambiance conviviale",
+  "faire connaissance avec quelqu'un",
+  "briser la glace",
+  "se sentir chez soi",
+  "Ne manquez pas la prochaine édition !"
+ ],
+ "bilan": [
+  [
+   "Points forts",
+   [
+    "Récit vivant et bien situé",
+    "Une rencontre concrète et touchante",
+    "Appel final aux lecteurs"
+   ]
+  ],
+  [
+   "À améliorer",
+   [
+    "Participes passés et « tout le monde »",
+    "« Même si » plutôt que « malgré que »",
+    "Relatif « que » et « avoir hâte de »"
+   ]
+  ],
+  [
+   "Conseils pour l'examen",
+   [
+    "Montrez POURQUOI : deux raisons claires",
+    "Utilisez d'abord, ensuite, surtout",
+    "Visez 130 à 140 mots pour être tranquille"
+   ]
+  ]
+ ],
+ "titre_court": "Une fête des voisins",
+ "thumb": "UNE FÊTE DES VOISINS|EXERCICE CORRIGÉ",
+ "prenom": "Brice"
+}
